@@ -1,0 +1,266 @@
+/* --- Base Styles & Variables --- */
+:root {
+    --primary-color: #ff8e9b; /* Pink accent */
+    --text-dark: #222;
+    --text-light: #777;
+    --border-color: #eaeaea;
+    --bg-light: #f8f8f8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Top Bar --- */
+.top-bar {
+    border-bottom: 1px solid var(--border-color);
+    font-size: 11px;
+    color: var(--text-light);
+    padding: 8px 0;
+}
+
+.top-bar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* --- Main Header --- */
+.main-header {
+    padding: 25px 0;
+    background-color: #fff;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--text-dark);
+}
+
+.search-container {
+    display: flex;
+    border: 1px solid var(--border-color);
+    border-radius: 30px;
+    overflow: hidden;
+    width: 50%;
+    max-width: 500px;
+}
+
+.search-container input {
+    border: none;
+    padding: 12px 20px;
+    width: 100%;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-btn {
+    background: transparent;
+    border: none;
+    padding: 0 15px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.user-actions {
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+}
+
+.cart {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+/* --- Navigation --- */
+.main-nav {
+    border-bottom: 1px solid var(--border-color);
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px 0;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-dark);
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--primary-color);
+}
+
+/* JS Sticky Class */
+.sticky {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+/* --- Main Content Layout --- */
+main.container {
+    margin-top: 30px;
+}
+
+/* --- Hero Banner --- */
+.hero-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fae8e9; /* Soft pink background */
+    border-radius: 10px;
+    padding: 60px 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Left Side: Content */
+.hero-content {
+    flex: 1;
+    max-width: 50%;
+    z-index: 2;
+}
+
+.hero-content .subtitle {
+    color: var(--primary-color);
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.hero-content h2 {
+    font-size: 64px; /* Large, bold typography */
+    line-height: 1.1;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.hero-content .price {
+    font-size: 22px;
+    color: var(--text-light);
+    margin-bottom: 35px;
+}
+
+.hero-content .price strong {
+    color: var(--text-dark);
+    font-size: 28px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 14px 35px;
+    border-radius: 5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #f77282; /* Slightly darker pink on hover */
+}
+
+/* Right Side: Image and Badge */
+.hero-image-wrapper {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.hero-img {
+    max-width: 100%;
+    max-height: 400px; /* Strict height limit */
+    object-fit: contain;
+    z-index: 1;
+}
+
+/* The decorative cursive text */
+.floating-badge {
+    position: absolute;
+    top: -20px;
+    right: 20px;
+    color: #ff6b81;
+    font-family: 'Brush Script MT', 'Lucida Handwriting', cursive; 
+    font-size: 42px;
+    transform: rotate(-15deg);
+    z-index: 2;
+}
+
+/* --- Responsive Adjustments for Mobile --- */
+@media (max-width: 768px) {
+    .hero-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    
+    .hero-content {
+        max-width: 100%;
+        margin-bottom: 40px;
+    }
+    
+    .hero-content h2 {
+        font-size: 42px;
+    }
+    
+    .hero-image-wrapper {
+        justify-content: center;
+    }
+    
+    .floating-badge {
+        top: 10px;
+        right: 0;
+    }
+}
