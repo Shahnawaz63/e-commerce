@@ -267,3 +267,67 @@
   `;
   document.head.appendChild(style);
 })();
+
+
+/* =============================================
+   HERO SLIDER
+   ============================================= */
+(function initHeroSlider() {
+  const slides = document.querySelectorAll('.slide');
+  const dots = document.querySelectorAll('.dot');
+  const prevBtn = document.querySelector('.slider-btn--prev');
+  const nextBtn = document.querySelector('.slider-btn--next');
+  
+  if (slides.length === 0) return;
+
+  let currentSlide = 0;
+  let slideInterval;
+
+  function goToSlide(index) {
+    slides[currentSlide].classList.remove('slide--active');
+    dots[currentSlide].classList.remove('dot--active');
+
+    currentSlide = (index + slides.length) % slides.length;
+
+    slides[currentSlide].classList.add('slide--active');
+    dots[currentSlide].classList.add('dot--active');
+  }
+
+  function nextSlide() {
+    goToSlide(currentSlide + 1);
+  }
+
+  function prevSlide() {
+    goToSlide(currentSlide - 1);
+  }
+
+  // Auto-play timer
+  function startSlider() {
+    slideInterval = setInterval(nextSlide, 5000); // Changes every 5 seconds
+  }
+
+  function resetInterval() {
+    clearInterval(slideInterval);
+    startSlider();
+  }
+
+  // Event Listeners
+  nextBtn.addEventListener('click', () => {
+    nextSlide();
+    resetInterval(); // Reset timer if user manually clicks
+  });
+
+  prevBtn.addEventListener('click', () => {
+    prevSlide();
+    resetInterval();
+  });
+
+  dots.forEach((dot, index) => {
+    dot.addEventListener('click', () => {
+      goToSlide(index);
+      resetInterval();
+    });
+  });
+
+  startSlider();
+})();

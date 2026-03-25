@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SADAAN – Modern Fashion & Accessories</title>
+  <title>SAGAAN – Modern Fashion & Accessories</title>
   <meta name="description"
     content="Shop the latest trends in fashion, accessories, jewelry and perfume at SADAAN. Free shipping on orders over $99." />
   <link rel="stylesheet" href="styles.css" />
@@ -37,7 +37,7 @@
   <!-- ===== MAIN HEADER ===== -->
   <header class="main-header">
     <div class="main-header__inner container">
-      <a href="#" class="logo" aria-label="SADAAN Home">SADAAN</a>
+      <a href="#" class="logo" aria-label="SADAAN Home">SAGAAN</a>
       <form class="search-form" role="search" id="search-form">
         <input type="search" class="search-form__input" id="search-input" placeholder="Find your product here..."
           aria-label="Search products" />
@@ -105,18 +105,48 @@
   </nav>
 
   <!-- ===== HERO / MAIN BANNER ===== -->
-  <section class="hero-banner" aria-label="Hero banner">
-    <div class="hero-banner__inner container">
-      <div class="hero-banner__content">
-        <p class="hero-banner__subtitle">Trending Accessories</p>
-        <h1 class="hero-banner__title">MODERN<br>SUNGLASSES</h1>
-        <p class="hero-banner__price">starting at <strong>$115.00</strong></p>
-        <a href="#" class="btn btn--pink" id="hero-shop-btn">Shop Now</a>
+ <section class="hero-slider" aria-label="Hero banner slider">
+    <div class="slider-container" id="hero-slider">
+      
+      <div class="slide slide--active">
+        <img src="Images/banner-1.jpg" alt="Two friends in modern sunglasses" class="slide__bg" />
+        <div class="slide__content container">
+          <p class="slide__subtitle">Trending Accessories</p>
+          <h1 class="slide__title">MODERN<br>SUNGLASSES</h1>
+          <p class="slide__price">starting at <strong>$115.00</strong></p>
+          <a href="#" class="btn btn--pink">Shop Now</a>
+        </div>
       </div>
-      <div class="hero-banner__image">
-        <img src="hero_banner.png" alt="Woman wearing modern sunglasses" />
-        <span class="hero-banner__hot-badge">Hot</span>
+
+      <div class="slide">
+        <img src="Images/banner-2.jpg" alt="Woman in sunglasses posing" class="slide__bg" />
+        <div class="slide__content container">
+          <p class="slide__subtitle">New Arrivals</p>
+          <h1 class="slide__title">SUMMER<br>VIBES</h1>
+          <p class="slide__price">starting at <strong>$89.00</strong></p>
+          <a href="#" class="btn btn--pink">Discover</a>
+        </div>
       </div>
+
+      <div class="slide">
+        <img src="Images/banner-3.jpg" alt="Woman in denim shorts and sunglasses" class="slide__bg" />
+        <div class="slide__content container">
+          <p class="slide__subtitle">Exclusive Offer</p>
+          <h1 class="slide__title">CASUAL<br>STYLE</h1>
+          <p class="slide__price">Flat <strong>30% OFF</strong></p>
+          <a href="#" class="btn btn--pink">Grab Deal</a>
+        </div>
+      </div>
+
+      <button class="slider-btn slider-btn--prev" aria-label="Previous slide">❮</button>
+      <button class="slider-btn slider-btn--next" aria-label="Next slide">❯</button>
+      
+      <div class="slider-dots">
+        <span class="dot dot--active" data-slide="0"></span>
+        <span class="dot" data-slide="1"></span>
+        <span class="dot" data-slide="2"></span>
+      </div>
+
     </div>
   </section>
 
@@ -166,7 +196,7 @@
           <h2 class="sidebar__heading sidebar__heading--mt">BEST SELLERS</h2>
           <ul class="sidebar__products">
             <li class="sidebar-product">
-              <div class="sidebar-product__img-wrap"><img src="product_grid.png" alt="Guyer Patchwork Bag"
+              <div class="sidebar-product__img-wrap"><img src="Images/jacket-3.jpg" alt="Guyer Patchwork Bag"
                   loading="lazy" /></div>
               <div class="sidebar-product__info">
                 <p class="sidebar-product__name">Guyer Patchwork Bag</p>
@@ -175,7 +205,7 @@
               </div>
             </li>
             <li class="sidebar-product">
-              <div class="sidebar-product__img-wrap"><img src="product_grid.png" alt="Satin Pleats Maxi"
+              <div class="sidebar-product__img-wrap"><img src="Images/shorts-2.jpg" alt="Satin Pleats Maxi"
                   loading="lazy" /></div>
               <div class="sidebar-product__info">
                 <p class="sidebar-product__name">Satin Pleats Maxi</p>
@@ -184,7 +214,7 @@
               </div>
             </li>
             <li class="sidebar-product">
-              <div class="sidebar-product__img-wrap"><img src="product_grid.png" alt="Wonderful Fall Midi"
+              <div class="sidebar-product__img-wrap"><img src="Images/clothes-3.jpg" alt="Wonderful Fall Midi"
                   loading="lazy" /></div>
               <div class="sidebar-product__info">
                 <p class="sidebar-product__name">Wonderful Fall Midi</p>
@@ -499,7 +529,7 @@
         <div class="testimonial-box">
           <img src="testimonial_avatar.png" alt="Alan Doe" class="testimonial-box__avatar" loading="lazy" />
           <p class="testimonial-box__quote">"I absolutely love this store! The quality is outstanding and the delivery
-            was faster than expected. Highly recommend SADAAN to anyone who loves fashion."</p>
+            was faster than expected. Highly recommend SAGAAN to anyone who loves fashion."</p>
           <p class="testimonial-box__name">Alan Doe</p>
           <p class="testimonial-box__role">Fashion Blogger</p>
           <div class="testimonial-box__stars">★★★★★</div>
@@ -678,7 +708,7 @@
             <ul class="footer-col__list footer-col__list--contact">
               <li>📍 123 Fashion Ave, New York, NY 10001</li>
               <li>📞 +1 (800) 555-0199</li>
-              <li>✉️ support@sadaan.com</li>
+              <li>✉️ support@sagaan.com</li>
               <li>🕐 Mon–Fri, 9AM – 6PM EST</li>
             </ul>
           </div>
@@ -698,7 +728,7 @@
             <span class="payment-icon" title="American Express">AMEX</span>
             <span class="payment-icon" title="Apple Pay">⊠Pay</span>
           </div>
-          <p class="footer-bottom__copy">© 2024 SADAAN. All rights reserved.</p>
+          <p class="footer-bottom__copy">© 2024 SAGAAN. All rights reserved.</p>
           <div class="footer-bottom__links">
             <a href="#">Privacy Policy</a>
             <a href="#">Terms of Use</a>
