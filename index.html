@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SADAAN – Modern Fashion & Accessories</title>
+  <meta name="description"
+    content="Shop the latest trends in fashion, accessories, jewelry and perfume at SADAAN. Free shipping on orders over $99." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ===== TOP UTILITY BAR ===== -->
+  <div class="utility-bar">
+    <div class="utility-bar__inner container">
+      <span class="utility-bar__shipping">FREE SHIPPING ON ORDERS OVER $99</span>
+      <div class="utility-bar__actions">
+        <select class="utility-select" id="currency-select" aria-label="Select currency">
+          <option>USD</option>
+          <option>EUR</option>
+          <option>GBP</option>
+        </select>
+        <select class="utility-select" id="language-select" aria-label="Select language">
+          <option>English</option>
+          <option>French</option>
+          <option>Spanish</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MAIN HEADER ===== -->
+  <header class="main-header">
+    <div class="main-header__inner container">
+      <a href="#" class="logo" aria-label="SADAAN Home">SADAAN</a>
+      <form class="search-form" role="search" id="search-form">
+        <input type="search" class="search-form__input" id="search-input" placeholder="Find your product here..."
+          aria-label="Search products" />
+        <button class="search-form__btn" type="submit" aria-label="Search">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor"
+            stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+        </button>
+      </form>
+      <nav class="header-icons" aria-label="User actions">
+        <a href="#" class="header-icon-btn" id="login-btn" aria-label="Login">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" stroke="currentColor"
+            stroke-width="2" viewBox="0 0 24 24">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+          </svg>
+        </a>
+        <a href="#" class="header-icon-btn" id="wishlist-btn" aria-label="Wishlist">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" stroke="currentColor"
+            stroke-width="2" viewBox="0 0 24 24">
+            <path
+              d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+          <span class="badge" aria-label="3 items in wishlist">3</span>
+        </a>
+        <a href="#" class="header-icon-btn" id="cart-btn" aria-label="Cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" stroke="currentColor"
+            stroke-width="2" viewBox="0 0 24 24">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="badge" aria-label="5 items in cart">5</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== LOWER NAVIGATION ===== -->
+  <nav class="lower-nav" aria-label="Main navigation">
+    <div class="lower-nav__inner container">
+      <ul class="lower-nav__list" role="menubar">
+        <li role="none"><a href="#" class="lower-nav__link lower-nav__link--active" role="menuitem">Home</a></li>
+        <li class="has-dropdown" role="none">
+          <a href="#" class="lower-nav__link" role="menuitem" aria-haspopup="true" aria-expanded="false"
+            id="categories-menu">Categories <span class="chevron">▾</span></a>
+          <ul class="dropdown-menu" role="menu" aria-label="Categories submenu">
+            <li role="none"><a href="#" role="menuitem">Clothing</a></li>
+            <li role="none"><a href="#" role="menuitem">Footwear</a></li>
+            <li role="none"><a href="#" role="menuitem">Jewelry</a></li>
+            <li role="none"><a href="#" role="menuitem">Accessories</a></li>
+            <li role="none"><a href="#" role="menuitem">Perfume</a></li>
+          </ul>
+        </li>
+        <li role="none"><a href="#" class="lower-nav__link" role="menuitem">Men's</a></li>
+        <li role="none"><a href="#" class="lower-nav__link" role="menuitem">Women's</a></li>
+        <li role="none"><a href="#" class="lower-nav__link" role="menuitem">Jewelry</a></li>
+        <li role="none"><a href="#" class="lower-nav__link" role="menuitem">Perfume</a></li>
+        <li role="none"><a href="#" class="lower-nav__link" role="menuitem">Blog</a></li>
+        <li role="none"><a href="#" class="lower-nav__link lower-nav__link--hot" role="menuitem">🔥 Hot Offers</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO / MAIN BANNER ===== -->
+  <section class="hero-banner" aria-label="Hero banner">
+    <div class="hero-banner__inner container">
+      <div class="hero-banner__content">
+        <p class="hero-banner__subtitle">Trending Accessories</p>
+        <h1 class="hero-banner__title">MODERN<br>SUNGLASSES</h1>
+        <p class="hero-banner__price">starting at <strong>$115.00</strong></p>
+        <a href="#" class="btn btn--pink" id="hero-shop-btn">Shop Now</a>
+      </div>
+      <div class="hero-banner__image">
+        <img src="hero_banner.png" alt="Woman wearing modern sunglasses" />
+        <span class="hero-banner__hot-badge">Hot</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCT CATEGORIES GRID ===== -->
+  <section class="categories-section" aria-labelledby="categories-heading">
+    <div class="container">
+      <div class="categories-grid">
+        <article class="category-card">
+          <div class="category-card__icon">👗</div>
+          <h3 class="category-card__name">Dress &amp; Frock</h3>
+          <p class="category-card__count">53 items</p>
+        </article>
+        <article class="category-card">
+          <div class="category-card__icon">👔</div>
+          <h3 class="category-card__name">Winter Wear</h3>
+          <p class="category-card__count">58 items</p>
+        </article>
+        <article class="category-card">
+          <div class="category-card__icon">👟</div>
+          <h3 class="category-card__name">Glasses &amp; Lens</h3>
+          <p class="category-card__count">68 items</p>
+        </article>
+        <article class="category-card">
+          <div class="category-card__icon">🧲</div>
+          <h3 class="category-card__name">Shorts &amp; Jeans</h3>
+          <p class="category-card__count">84 items</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BEST SELLERS / SIDEBAR + PRODUCT TABS ===== -->
+  <section class="bestsellers-section" aria-labelledby="bestsellers-heading">
+    <div class="container">
+      <div class="bestsellers-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" aria-label="Category sidebar">
+          <h2 class="sidebar__heading">CATEGORY</h2>
+          <ul class="sidebar__list">
+            <li><a href="#" class="sidebar__link">👕 Clothing</a></li>
+            <li><a href="#" class="sidebar__link">👟 Footwear</a></li>
+            <li><a href="#" class="sidebar__link">👜 Bags</a></li>
+            <li><a href="#" class="sidebar__link">💍 Accessories</a></li>
+            <li><a href="#" class="sidebar__link">🌸 Bags</a></li>
+          </ul>
+          <h2 class="sidebar__heading sidebar__heading--mt">BEST SELLERS</h2>
+          <ul class="sidebar__products">
+            <li class="sidebar-product">
+              <div class="sidebar-product__img-wrap"><img src="product_grid.png" alt="Guyer Patchwork Bag"
+                  loading="lazy" /></div>
+              <div class="sidebar-product__info">
+                <p class="sidebar-product__name">Guyer Patchwork Bag</p>
+                <div class="sidebar-product__stars">★★★★☆</div>
+                <p class="sidebar-product__price">$120.00 <del>$180.00</del></p>
+              </div>
+            </li>
+            <li class="sidebar-product">
+              <div class="sidebar-product__img-wrap"><img src="product_grid.png" alt="Satin Pleats Maxi"
+                  loading="lazy" /></div>
+              <div class="sidebar-product__info">
+                <p class="sidebar-product__name">Satin Pleats Maxi</p>
+                <div class="sidebar-product__stars">★★★★★</div>
+                <p class="sidebar-product__price">$85.00 <del>$100.00</del></p>
+              </div>
+            </li>
+            <li class="sidebar-product">
+              <div class="sidebar-product__img-wrap"><img src="product_grid.png" alt="Wonderful Fall Midi"
+                  loading="lazy" /></div>
+              <div class="sidebar-product__info">
+                <p class="sidebar-product__name">Wonderful Fall Midi</p>
+                <div class="sidebar-product__stars">★★★★☆</div>
+                <p class="sidebar-product__price">$95.00 <del>$125.00</del></p>
+              </div>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Product Tabs -->
+        <div class="product-tabs">
+          <div class="tab-header" role="tablist">
+            <button class="tab-btn tab-btn--active" role="tab" aria-selected="true" id="tab-new" data-tab="new">New
+              Arrivals</button>
+            <button class="tab-btn" role="tab" aria-selected="false" id="tab-trending"
+              data-tab="trending">Trending</button>
+            <button class="tab-btn" role="tab" aria-selected="false" id="tab-rated" data-tab="rated">Top Rated</button>
+          </div>
+          <div class="tab-content tab-content--active" id="tab-panel-new" role="tabpanel" aria-labelledby="tab-new">
+            <ul class="tab-product-list">
+              <li class="tab-product"><img src="Images/sports-1.jpg" alt="Bedding &amp; Running Sneakers"
+                  loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Bedding &amp; Running Sneakers</p><span class="tab-product__new">New</span>
+                  <p class="tab-product__price"><strong>$80.00</strong> <del>$110.00</del></p>
+                </div>
+              </li>
+              <li class="tab-product"><img src="Images/jewellery-3.jpg" alt="Neck Collar Women S..." loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Neck Collar Women S...</p><span class="tab-product__new">New</span>
+                  <p class="tab-product__price"><strong>$65.00</strong> <del>$90.00</del></p>
+                </div>
+              </li>
+              <li class="tab-product"><img src="Images/clothes-1.jpg" alt="Slack Flat Emma Dress..." loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Slack Flat Emma Dress</p><span class="tab-product__new">New</span>
+                  <p class="tab-product__price"><strong>$120.00</strong> <del>$160.00</del></p>
+                </div>
+              </li>
+              <li class="tab-product"><img src="Images/shirt-2.jpg" alt="Men's Plain Casual White" loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Men's Plain Casual White</p><span class="tab-product__new">New</span>
+                  <p class="tab-product__price"><strong>$45.00</strong> <del>$65.00</del></p>
+                </div>
+              </li>
+              <li class="tab-product"><img src="Images/clothes-2.jpg" alt="Women Fashion Dress" loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Women Fashion Dress</p><span class="tab-product__new">New</span>
+                  <p class="tab-product__price"><strong>$110.00</strong> <del>$145.00</del></p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="tab-content" id="tab-panel-trending" role="tabpanel" aria-labelledby="tab-trending" hidden>
+            <ul class="tab-product-list">
+              <li class="tab-product"><img src="Images/shoe-2.jpg" alt="Classic Oxford Shoes" loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Classic Oxford Shoes</p><span class="tab-product__new">Trend</span>
+                  <p class="tab-product__price"><strong>$95.00</strong> <del>$130.00</del></p>
+                </div>
+              </li>
+              <li class="tab-product"><img src="Images/jacket-1.jpg" alt="Black Formal Blazer" loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Black Formal Blazer</p><span class="tab-product__new">Trend</span>
+                  <p class="tab-product__price"><strong>$150.00</strong> <del>$200.00</del></p>
+                </div>
+              </li>
+              <li class="tab-product"><img src="Images/watch-4.jpg" alt="Gold Pocket Watch" loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Gold Pocket Watch</p><span class="tab-product__new">Trend</span>
+                  <p class="tab-product__price"><strong>$220.00</strong> <del>$300.00</del></p>
+                </div>
+              </li>
+              <li class="tab-product"><img src="Images/watch-2.jpg" alt="Smart Band Pro" loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Smart Band Pro</p><span class="tab-product__new">Trend</span>
+                  <p class="tab-product__price"><strong>$180.00</strong> <del>$240.00</del></p>
+                </div>
+              </li>
+              <li class="tab-product"><img src="Images/party-wear-2.jpg" alt="Nude Block Heels" loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Nude Block Heels</p><span class="tab-product__new">Trend</span>
+                  <p class="tab-product__price"><strong>$75.00</strong> <del>$100.00</del></p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="tab-content" id="tab-panel-rated" role="tabpanel" aria-labelledby="tab-rated" hidden>
+            <ul class="tab-product-list">
+              <li class="tab-product"><img src="Images/shoe-3.jpg" alt="Leather Ankle Boots" loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Leather Ankle Boots</p><span class="tab-product__new">Top</span>
+                  <p class="tab-product__price"><strong>$130.00</strong> <del>$180.00</del></p>
+                </div>
+              </li>
+              <li class="tab-product"><img src="Images/jacket-6.jpg" alt="Trench Coat Classic" loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Trench Coat Classic</p><span class="tab-product__new">Top</span>
+                  <p class="tab-product__price"><strong>$195.00</strong> <del>$270.00</del></p>
+                </div>
+              </li>
+              <li class="tab-product"><img src="Images/clothes-1.jpg" alt="Floral Print Maxi Dress" loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Floral Print Maxi Dress</p><span class="tab-product__new">Top</span>
+                  <p class="tab-product__price"><strong>$88.00</strong> <del>$115.00</del></p>
+                </div>
+              </li>
+              <li class="tab-product"><img src="Images/clothes-4.jpg" alt="Silk Evening Blouse" loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Silk Evening Blouse</p><span class="tab-product__new">Top</span>
+                  <p class="tab-product__price"><strong>$72.00</strong> <del>$95.00</del></p>
+                </div>
+              </li>
+              <li class="tab-product"><img src="Images/shorts-1.jpg" alt="Wool Knit Cardigan" loading="lazy" />
+                <div class="tab-product__info">
+                  <p>Wool Knit Cardigan</p><span class="tab-product__new">Top</span>
+                  <p class="tab-product__price"><strong>$60.00</strong> <del>$80.00</del></p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DEAL OF THE DAY ===== -->
+  <section class="deal-section" aria-labelledby="deal-heading">
+    <div class="container">
+      <h2 class="section-title" id="deal-heading">Deal Of The Day</h2>
+      <div class="deal-card">
+        <div class="deal-card__image">
+          <img src="deal_product.png" alt="Shampoo, Conditioner &amp; Refresher Packs" />
+        </div>
+        <div class="deal-card__details">
+          <h3 class="deal-card__title">Shampoo, Conditioner &amp; Refresher Packs</h3>
+          <p class="deal-card__desc">Premium hair care collection — nourish, restore, and refresh your hair daily with
+            our expertly blended formulas.</p>
+          <p class="deal-card__price"><del>€200.00</del> <strong>€150.00</strong></p>
+          <a href="#" class="btn btn--pink" id="deal-cart-btn">Add To Cart</a>
+          <div class="deal-timer">
+            <p class="deal-timer__label">Ends In:</p>
+            <div class="deal-timer__boxes" aria-live="polite">
+              <div class="timer-box"><span class="timer-box__value" id="timer-days">00</span><span
+                  class="timer-box__unit">Days</span></div>
+              <div class="timer-box"><span class="timer-box__value" id="timer-hours">00</span><span
+                  class="timer-box__unit">Hours</span></div>
+              <div class="timer-box"><span class="timer-box__value" id="timer-mins">00</span><span
+                  class="timer-box__unit">Mins</span></div>
+              <div class="timer-box"><span class="timer-box__value" id="timer-secs">00</span><span
+                  class="timer-box__unit">Secs</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEW PRODUCTS GRID ===== -->
+  <section class="new-products-section" aria-labelledby="new-products-heading">
+    <div class="container">
+      <h2 class="section-title" id="new-products-heading">New Products</h2>
+      <div class="products-grid" id="products-grid">
+
+        <article class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="Images/jacket-3.jpg" alt="Green Military Jacket" loading="lazy" />
+            <span class="product-card__badge product-card__badge--pink">15% off</span>
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Add to wishlist">♡</button>
+              <button class="product-card__action-btn" aria-label="Quick view">⊙</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Men's Wear</p>
+            <h3 class="product-card__title">Green Military Jacket</h3>
+            <div class="product-card__stars" aria-label="3 out of 5 stars">★★★☆☆</div>
+            <p class="product-card__price"><strong>$28.50</strong> <del>$33.00</del></p>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="Images/jacket-4.jpg" alt="Navy Blue Overcoat" loading="lazy" />
+            <span class="product-card__badge product-card__badge--black">Hot</span>
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Add to wishlist">♡</button>
+              <button class="product-card__action-btn" aria-label="Quick view">⊙</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Men's Wear</p>
+            <h3 class="product-card__title">Navy Blue Overcoat</h3>
+            <div class="product-card__stars" aria-label="4 out of 5 stars">★★★★☆</div>
+            <p class="product-card__price"><strong>$30.00</strong> <del>$60.00</del></p>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="Images/jacket-5.jpg" alt="Brown Trench Coat" loading="lazy" />
+            <span class="product-card__badge product-card__badge--pink">Best</span>
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Add to wishlist">♡</button>
+              <button class="product-card__action-btn" aria-label="Quick view">⊙</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Women's Wear</p>
+            <h3 class="product-card__title">Brown Trench Coat</h3>
+            <div class="product-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="product-card__price"><strong>$98.00</strong> <del>$150.00</del></p>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="Images/clothes-4.jpg" alt="Black Evening Dress" loading="lazy" />
+            <span class="product-card__badge product-card__badge--black">Hot</span>
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Add to wishlist">♡</button>
+              <button class="product-card__action-btn" aria-label="Quick view">⊙</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Women's Wear</p>
+            <h3 class="product-card__title">Black Evening Dress</h3>
+            <div class="product-card__stars" aria-label="4 out of 5 stars">★★★★☆</div>
+            <p class="product-card__price"><strong>$26.00</strong> <del>$46.00</del></p>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="Images/shoe-1.jpg" alt="Tan Leather Oxford" loading="lazy" />
+            <span class="product-card__badge product-card__badge--pink">Sale</span>
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Add to wishlist">♡</button>
+              <button class="product-card__action-btn" aria-label="Quick view">⊙</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Footwear</p>
+            <h3 class="product-card__title">Tan Leather Oxford</h3>
+            <div class="product-card__stars" aria-label="4 out of 5 stars">★★★★☆</div>
+            <p class="product-card__price"><strong>$79.00</strong> <del>$120.00</del></p>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="Images/watch-3.jpg" alt="Gold Pocket Watch" loading="lazy" />
+            <span class="product-card__badge product-card__badge--black">Best</span>
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Add to wishlist">♡</button>
+              <button class="product-card__action-btn" aria-label="Quick view">⊙</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Accessories</p>
+            <h3 class="product-card__title">Gold Pocket Watch</h3>
+            <div class="product-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="product-card__price"><strong>$105.00</strong> <del>$165.00</del></p>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="Images/watch-1.jpg" alt="Black Smart Watch" loading="lazy" />
+            <span class="product-card__badge product-card__badge--pink">New</span>
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Add to wishlist">♡</button>
+              <button class="product-card__action-btn" aria-label="Quick view">⊙</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Electronics</p>
+            <h3 class="product-card__title">Black Smart Watch</h3>
+            <div class="product-card__stars" aria-label="4 out of 5 stars">★★★★☆</div>
+            <p class="product-card__price"><strong>$480.00</strong> <del>$550.00</del></p>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__img-wrap">
+            <img src="Images/party-wear-1.jpg" alt="Nude Strappy Heels" loading="lazy" />
+            <span class="product-card__badge product-card__badge--pink">Hot</span>
+            <div class="product-card__actions">
+              <button class="product-card__action-btn" aria-label="Add to wishlist">♡</button>
+              <button class="product-card__action-btn" aria-label="Quick view">⊙</button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <p class="product-card__category">Footwear</p>
+            <h3 class="product-card__title">Nude Strappy Heels</h3>
+            <div class="product-card__stars" aria-label="3 out of 5 stars">★★★☆☆</div>
+            <p class="product-card__price"><strong>$25.00</strong> <del>$40.00</del></p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIAL + SUMMER COLLECTION + SERVICES ===== -->
+  <section class="three-col-section" aria-label="Testimonials, summer collection, and services">
+    <div class="container">
+      <div class="three-col-layout">
+
+        <!-- Testimonial -->
+        <div class="testimonial-box">
+          <img src="testimonial_avatar.png" alt="Alan Doe" class="testimonial-box__avatar" loading="lazy" />
+          <p class="testimonial-box__quote">"I absolutely love this store! The quality is outstanding and the delivery
+            was faster than expected. Highly recommend SADAAN to anyone who loves fashion."</p>
+          <p class="testimonial-box__name">Alan Doe</p>
+          <p class="testimonial-box__role">Fashion Blogger</p>
+          <div class="testimonial-box__stars">★★★★★</div>
+        </div>
+
+        <!-- Summer Collection Banner -->
+        <div class="summer-banner">
+          <img src="summer_collection.png" alt="Summer Collection" class="summer-banner__img" loading="lazy" />
+          <div class="summer-banner__overlay">
+            <span class="summer-banner__tag">SUMMER SALE</span>
+            <h3 class="summer-banner__title">Summer<br>Collection</h3>
+            <p class="summer-banner__price">Starting at $30</p>
+            <a href="#" class="summer-banner__link" id="summer-shop-btn">SHOP NOW →</a>
+          </div>
+        </div>
+
+        <!-- Our Services -->
+        <div class="services-box">
+          <h3 class="services-box__title">Our Services</h3>
+          <ul class="services-list">
+            <li class="services-item">
+              <span class="services-item__icon">🌍</span>
+              <div>
+                <p class="services-item__name">International Delivery</p>
+                <p class="services-item__desc">Ships to 50+ countries worldwide</p>
+              </div>
+            </li>
+            <li class="services-item">
+              <span class="services-item__icon">💬</span>
+              <div>
+                <p class="services-item__name">Real-time Support</p>
+                <p class="services-item__desc">24/7 live chat and email support</p>
+              </div>
+            </li>
+            <li class="services-item">
+              <span class="services-item__icon">🔄</span>
+              <div>
+                <p class="services-item__name">Money Back Guarantee</p>
+                <p class="services-item__desc">30-day hassle-free returns</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LATEST POSTS / BLOG ===== -->
+  <section class="blog-section" aria-labelledby="blog-heading">
+    <div class="container">
+      <h2 class="section-title" id="blog-heading">Latest Posts</h2>
+      <div class="blog-grid">
+
+        <article class="blog-card">
+          <a href="#" class="blog-card__img-wrap" aria-label="Read: Clothes Retail 5%...">
+            <img src="Images/blog-1.jpg" alt="Clothes Retail article" loading="lazy" />
+            <span class="blog-card__category">Fashion</span>
+          </a>
+          <div class="blog-card__body">
+            <h3 class="blog-card__title"><a href="#">Clothes Retail 5% 2022 Guide for Clothes Descriptions</a></h3>
+            <p class="blog-card__meta"><span>By Alan Doe</span> · <time datetime="2022-06-15">Jun 15, 2022</time></p>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <a href="#" class="blog-card__img-wrap" aria-label="Read: Cashmere fashion...">
+            <img src="Images/blog-2.jpg" alt="Cashmere fashion article" loading="lazy" />
+            <span class="blog-card__category">Style</span>
+          </a>
+          <div class="blog-card__body">
+            <h3 class="blog-card__title"><a href="#">Cashmere fashion Transfer: How to Mix the Fitting Terms</a></h3>
+            <p class="blog-card__meta"><span>By Sara Lee</span> · <time datetime="2022-05-28">May 28, 2022</time></p>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <a href="#" class="blog-card__img-wrap" aria-label="Read: 177 Women Wear...">
+            <img src="Images/blog-3.jpg" alt="Women wear article" loading="lazy" />
+            <span class="blog-card__category">Trends</span>
+          </a>
+          <div class="blog-card__body">
+            <h3 class="blog-card__title"><a href="#">177 Women Wear Shared: Cloth Wear Shared Online Awareness</a></h3>
+            <p class="blog-card__meta"><span>By Kim Park</span> · <time datetime="2022-05-10">May 10, 2022</time></p>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <a href="#" class="blog-card__img-wrap" aria-label="Read: Cashmere Mix Trends...">
+            <img src="Images/blog-4.jpg" alt="Cashmere mix trends article" loading="lazy" />
+            <span class="blog-card__category">Tips</span>
+          </a>
+          <div class="blog-card__body">
+            <h3 class="blog-card__title"><a href="#">Cashmere Mix Trends: How to Mix the Makeup Trends</a></h3>
+            <p class="blog-card__meta"><span>By Jane Smith</span> · <time datetime="2022-04-22">Apr 22, 2022</time></p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" aria-label="Site footer">
+
+    <!-- Brand directory bar -->
+    <div class="footer-brands">
+      <div class="container">
+        <p class="footer-brands__label">BRAND DIRECTORY:</p>
+        <ul class="footer-brands__list">
+          <li><a href="#">Zara</a></li>
+          <li><a href="#">H&amp;M</a></li>
+          <li><a href="#">Mango</a></li>
+          <li><a href="#">Gucci</a></li>
+          <li><a href="#">Prada</a></li>
+          <li><a href="#">Versace</a></li>
+          <li><a href="#">Armani</a></li>
+          <li><a href="#">Calvin Klein</a></li>
+          <li><a href="#">Tommy Hilfiger</a></li>
+          <li><a href="#">Levi's</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Main footer links -->
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-main__grid">
+
+          <div class="footer-col">
+            <h4 class="footer-col__heading">Popular Categories</h4>
+            <ul class="footer-col__list">
+              <li><a href="#">Dresses</a></li>
+              <li><a href="#">Footwear</a></li>
+              <li><a href="#">Accessories</a></li>
+              <li><a href="#">Jewelry</a></li>
+              <li><a href="#">Bags</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col__heading">Products</h4>
+            <ul class="footer-col__list">
+              <li><a href="#">New Arrivals</a></li>
+              <li><a href="#">Best Sellers</a></li>
+              <li><a href="#">Sale Items</a></li>
+              <li><a href="#">Gift Cards</a></li>
+              <li><a href="#">Bundles</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col__heading">Our Company</h4>
+            <ul class="footer-col__list">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Sustainability</a></li>
+              <li><a href="#">Affiliates</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col__heading">Services</h4>
+            <ul class="footer-col__list">
+              <li><a href="#">Shipping Info</a></li>
+              <li><a href="#">Returns</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">Order Tracking</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col__heading">Contact</h4>
+            <ul class="footer-col__list footer-col__list--contact">
+              <li>📍 123 Fashion Ave, New York, NY 10001</li>
+              <li>📞 +1 (800) 555-0199</li>
+              <li>✉️ support@sadaan.com</li>
+              <li>🕐 Mon–Fri, 9AM – 6PM EST</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer bottom bar -->
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom__inner">
+          <div class="footer-bottom__payments" aria-label="Accepted payment methods">
+            <span class="payment-icon" title="Visa">VISA</span>
+            <span class="payment-icon" title="Mastercard">MC</span>
+            <span class="payment-icon" title="PayPal">PP</span>
+            <span class="payment-icon" title="American Express">AMEX</span>
+            <span class="payment-icon" title="Apple Pay">⊠Pay</span>
+          </div>
+          <p class="footer-bottom__copy">© 2024 SADAAN. All rights reserved.</p>
+          <div class="footer-bottom__links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
