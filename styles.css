@@ -331,10 +331,53 @@ select { font-family: inherit; }
 .product-card__badge { position: absolute; top: 12px; left: 12px; font-size: 0.72rem; font-weight: 700; padding: 4px 10px; border-radius: var(--radius-lg); letter-spacing: 0.06em; }
 .product-card__badge--pink { background: var(--pink); color: var(--black); }
 .product-card__badge--black { background: var(--black); color: var(--white); }
-.product-card__actions { position: absolute; top: 10px; right: 10px; display: flex; flex-direction: column; gap: 6px; opacity: 0; transform: translateX(12px); transition: opacity var(--transition), transform var(--transition); }
-.product-card:hover .product-card__actions { opacity: 1; transform: translateX(0); }
-.product-card__action-btn { width: 32px; height: 32px; background: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem; box-shadow: 0 2px 8px rgba(0,0,0,0.12); transition: background var(--transition), color var(--transition); }
-.product-card__action-btn:hover { background: var(--pink); }
+
+/* ---- Hover Actions Bar ---- */
+.product-card__actions { 
+  position: absolute; 
+  bottom: 0; 
+  left: 0; 
+  width: 100%; 
+  background: var(--pink); /* Uses your theme's pink color */
+  display: flex; 
+  flex-direction: row; 
+  justify-content: center; 
+  gap: 12px; 
+  padding: 14px 0; 
+  opacity: 0; 
+  /* Starts hidden below the image edge */
+  transform: translateY(100%); 
+  transition: opacity 0.3s ease, transform 0.3s ease; 
+}
+
+/* Slide up on hover */
+.product-card:hover .product-card__actions { 
+  opacity: 1; 
+  transform: translateY(0); 
+}
+
+/* Button Styling inside the pink bar */
+.product-card__action-btn { 
+  width: 38px; 
+  height: 38px; 
+  background: transparent; 
+  border: 1px solid var(--white); 
+  color: var(--white); 
+  border-radius: 50%; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  font-size: 1.1rem; 
+  box-shadow: none; 
+  transition: background var(--transition), color var(--transition), transform var(--transition); 
+}
+
+/* Button Hover State */
+.product-card__action-btn:hover { 
+  background: var(--white); 
+  color: var(--pink-dark);
+  transform: scale(1.1); /* Slight pop effect when hovering over the button */
+}
 .product-card__info { padding: 14px 16px; }
 .product-card__category { font-size: 0.72rem; color: var(--gray); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px; }
 .product-card__title { font-size: 0.9rem; font-weight: 600; margin-bottom: 6px; }
